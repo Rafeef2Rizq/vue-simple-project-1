@@ -1,0 +1,21 @@
+{
+  "name": "Smiley",
+  "spots": 5,
+  "members": [
+    {
+      "name": "Sally",
+      "email": "sally12@gmail.com",
+      "status": "Active"
+    },
+    {
+      "name": "emy",
+      "email": "emaysd@gmail.com",
+      "status": "Active"
+    },
+    {
+      "name": "Hellen",
+      "email": "hellenohhh@gmail.com",
+      "status": "Active"
+    }
+  ]
+}
